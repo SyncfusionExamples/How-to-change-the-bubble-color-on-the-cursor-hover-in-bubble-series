@@ -4,21 +4,20 @@ This article explains how to change the bubble color on the cursor hover in [Bla
 
 ## Features
 
-* Render interactive Bubble charts with customizable data points.
-* Change bubble colors dynamically when the cursor hovers over a bubble.
-* Highlight specific data points to improve user interaction and data exploration.
-* Customize hover styles to enhance chart visualization and user experience.
-* Provide visual feedback for mouse interactions with chart elements.
-* Configure bubble appearance using built-in chart events and customization APIs.
-* Improve data readability by emphasizing hovered bubbles.
-* Support interactive analysis of Bubble series data.
-* Create engaging and responsive chart visualizations with hover effects.
-* Demonstrate advanced Bubble chart customization techniques in Blazor Charts.
+- **Dynamic bubble color customization** - Demonstrates how to change the appearance of bubble series points when users hover over them.
+- **Interactive hover effects** - Applies custom color changes to bubbles in response to mouse and touch interactions.
+- **Enhanced data visualization** - Improves chart readability by visually highlighting the active bubble being inspected.
+- **Interactive data exploration** - Helps users focus on specific data points while analyzing bubble chart data.
+- **Custom event-based styling** - Demonstrates implementing conditional styling logic based on chart interaction events.
+- **Improved user experience** - Provides immediate visual feedback when users hover over chart elements.
+- **Bubble series customizations** - Shows how to customize bubble appearance beyond the default chart rendering behavior.
+- **Attention-grabbing data highlights** - Makes selected data points stand out from surrounding bubbles for easier analysis.
+- **Syncfusion Chart integration** - Showcases interactive customization capabilities available in the Syncfusion Blazor Chart component.
 
 ## Prerequisites
 
-- Visual Studio 2026 or Visual Studio Code
-- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
 ## How to run the project
 
@@ -31,19 +30,25 @@ This article explains how to change the bubble color on the cursor hover in [Bla
 
 **Visual Studio Code**:
 
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `BubblePointHighlight.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd How-to-change-the-bubble-color-on-the-cursor-hover-in-bubble-series
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
 Open the URL displayed in the terminal after the application starts.
 
-## Sample code
+## Code example
 
 **Highlighting the bubble point on mouse hover**:
 
@@ -53,7 +58,7 @@ The color which needs to be changes is set to the [HighLightColor](https://help.
 
 The following code example demonstrates this.
 
-**Index.razor**
+**Home.razor**
 
 ```cshtml
 
@@ -107,9 +112,9 @@ The following screenshot illustrates the output of the above code snippet.
 
 ![](/bubble-point-color-change-on-hover.gif)
 
-**Conclusion**:
+## Conclusion
 
-We hope you enjoyed learning how to change bubble color on cursor hover in Blazor Chart Component.
+We hope you enjoyed learning how to change bubble color on cursor hover in Blazor Chart component.
 
 You can refer to our [Blazor Chart feature tour](https://www.syncfusion.com/blazor-components/blazor-charts) page to know about its other groundbreaking feature representations and [documentation](https://help.syncfusion.com/chart-sdk/blazor/charts/getting-started), and how to quickly get started for configuration specifications. You can also explore our [Blazor Chart example](https://blazor.syncfusion.com/demos/chart/line?theme=fluent2) to understand how to create and manipulate data.
 
